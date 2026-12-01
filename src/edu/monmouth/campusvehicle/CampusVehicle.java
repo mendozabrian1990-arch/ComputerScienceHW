@@ -91,5 +91,12 @@ public class CampusVehicle {
 		return color;
 		
 	}
-	
+	@Override
+	public String toString() {
+		return "\nClass: " + getClass() +"\n" 
+	+ "Id: " + getId() + "\n" 
+	+ "Location: " + getLocation() + "\n" 
+	+ "Available: " + isAvailable() + "\n" 
+	+ "Color: " + getColor();
+	}
 }

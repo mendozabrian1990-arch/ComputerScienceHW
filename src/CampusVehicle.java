@@ -1,4 +1,4 @@
-package edu.monmouth.campusvehicle;
+
 
 public class CampusVehicle {
 	private String id;
