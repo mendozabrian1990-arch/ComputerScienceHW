@@ -9,6 +9,7 @@ public enum Color {
 		ORANGE,
 		BROWN,
 		YELLOW,
+		WHITE,
 		UNKNOWN
 	
 }
